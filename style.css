@@ -1,0 +1,430 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-size: cover;
+    background-color: #000000;
+}
+
+.main-header {
+    background-color: #dddddd5e;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    /* color: #dddddd5e; */
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 15px;
+    color: #dddddd5e;
+
+}
+
+.header-right { display: flex; align-items: center; }
+
+.search-bar {
+    display: flex;
+    flex: 0.5;
+    background:none;
+    border-radius: 5px;
+    overflow: hidden;
+    
+
+}
+
+header input {
+    border: none;
+    padding: 10px;
+    width: 900PX;
+    outline: none;
+    background-color: #fff;
+    border-radius: 15px;
+}
+header input:hover{
+    border-radius: 30px;
+    transition: 1s;
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid #ffffff1a;
+
+}
+
+
+
+header button {
+    background: #ec489933;
+    border: none;
+    color: white;
+    padding: 0 15px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.login-btn {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    border-radius: 30px;
+    transition: 1s;
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+ }
+ 
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -250px; 
+    width: 250px;
+    height: 100%;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 2px 0 5px #00000033;
+    transition: 0.4s;
+    z-index: 1001;
+    padding-top: 60px;
+}
+
+.sidebar.active { right: 0; }
+
+.sidebar-nav a {
+    display: block;
+    padding: 15px 25px;
+    color: #f5f7fa;
+    text-decoration: none;
+}
+
+.sidebar-nav a:hover {
+     
+    outline: none;
+    border-radius: 30px;
+    transition: 1s; 
+    border-radius: 10px;
+    transition: 1s;
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #ddd;
+    
+}
+.close-btn:hover{
+    color: red;
+}
+
+
+.content { padding: 50px 5%; }
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    transition: 0.4s;
+    border: 1px solid #ffffff1a;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    color: #fff;
+    background-color: #dddddd78;
+    
+}
+.product-card:hover{
+    border-radius: 30px;
+    transition: 1s;
+    transform: scale(1.1);
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid #ffffff1a;
+    
+}
+
+.product-img {
+    height: 200px;
+    background: #ddd;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+
+.add-to-cart {
+    background: linear-gradient(135deg, #ffffff33, #ffffff0d);
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.add-to-cart:hover{
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    transition: 1s;
+    transform: scaleX(1.2);
+}
+
+.popup-overlay {
+    position: fixed;
+    top: 80px;
+    left: 80px;
+    width: 40%;
+    height: 50%;
+    color: #fff;
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    
+}
+.popup-content {
+    padding: 30px 20px;
+    border-radius: 20px;
+    width: 50%;
+    position: relative;
+    height: 100%;
+    background-color: #0c0c0c33;
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    
+}
+.popup-content h2{
+    color: black;
+}
+.close-popup {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 25px;
+    cursor: pointer;
+    color: #fff;
+}
+.close-popup:hover{
+    color: red;
+}
+
+.input-group label { 
+    display: block;
+    margin-bottom: 5px; 
+}
+.input-group{
+    cursor: pointer;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+}
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #7573730d;
+    border-radius: 20px; 
+    background-color: #49494933;   
+    
+}
+.input-group input:hover{
+    border-radius: 30px;
+    transition: 1s;
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #49494933;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.submit-btn:hover{
+    border-radius: 30px;
+    transition: 1s;
+    box-shadow: 0 0 22px #c084fc,0 0 44px #ec489933;
+    background-color: #ffffff33;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+.auth-button{
+    padding: 10px ;
+}
+.auth-button button{
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    background-color: #49494933;
+
+}
+.auth-button .btn-google:hover{
+    background: linear-gradient(45deg, red, yellow, green, blue);
+    border-radius: 30px;
+    color: #fff;
+    transition: 1s;
+    box-shadow: 0 0 22px red, 0 0 44px yellow;
+    transform: scaleX(1.1);
+
+    
+
+}
+.btn-google{
+    background-color: #000;
+    color: #000000;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #7573730d;
+    border-radius: 20px; 
+    background-color: #49494933;
+
+}
+.btn-google .fa-brands.fa-google{
+    background: linear-gradient(172deg, red , yellow, green , blue );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+
+}
+
+.btn-apple{
+    background-color: #000000;
+    color: #fff;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #7573730d;
+    border-radius: 20px; 
+    background-color: #49494933;
+}
+.auth-button .btn-apple:hover{
+    background-color: #000000;
+    color: #fff;
+    transition: 1s;
+    box-shadow: 0 0 22px #fff, 0 0 44px #000000;
+    transform: scaleX(1.1);
+
+}
+.product-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+@media screen and (max-width: 768px) {
+    .main-header {
+        padding: 10px 3%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+        margin-right: 5px;
+    }
+
+    header input {
+        width: 100%;
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .popup-overlay {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        padding: 20px;
+    }
+
+    .popup-content {
+        width: 95%;
+        max-width: 400px;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 10px;
+    }
+
+    .product-card {
+        padding: 8px;
+    }
+
+    .product-img {
+        height: 150px;
+    }
+
+    .product-card h3 {
+        font-size: 14px;
+    }
+
+    .add-to-cart {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header-left .login-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+    
+    .logo {
+        font-size: 16px;
+    }
+}

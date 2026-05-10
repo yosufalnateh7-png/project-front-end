@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="900#" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELC Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  </head>
+  <body>
+    <div class="container">
+    <header class="main-header">
+      <div class="header-right">
+        <button id="menu-btn" class="icon-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="logo">ELC Store</div>
+      </div>
+      
+      <input type="search" placeholder="ابحث عن منتج..." />
+      <div class="search-bar">
+      </div>
+
+      <div class="header-left">
+        <button id="login-open" class="login-btn">تسجيل الدخول</button>
+      </div>
+    </header>
+
+    <div id="sidebar" class="sidebar">
+      <button id="close-sidebar" class="close-btn">&times;</button>
+      <nav class="sidebar-nav">
+        <a href="index.html"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="Electronic.html"
+          ><i class="fas fa-mobile-alt"></i> إلكترونيات</a
+        >
+        <a href="Accessoris.html"
+          ><i class="fas fa-headphones"></i> الاكسسوارات</a
+        >
+        <a href="Copmuters.html"><i class="fas fa-laptop"></i> حواسيب</a>
+      </nav>
+    </div>
+
+    <main class="content">
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images0.jfif" alt="" />
+          </div>
+          <h3>iphone xr</h3>
+          <p class="price"><s>1000$ </s>800$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images1.jfif" alt="" />
+          </div>
+          <h3>iphone 16 pro max</h3>
+          <p class="price"><s>1500$</s>1200$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images2.jfif" alt="" />
+          </div>
+          <h3>iphone X</h3>
+          <p class="price">600$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images3.jfif" alt="" />
+          </div>
+          <h3>iphone 11</h3>
+          <p class="price">700$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images4.jfif" alt="" />
+          </div>
+          <h3>iphone 12</h3>
+          <p class="price">400$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images5.jfif" alt="" />
+          </div>
+          <h3>iphone 12 pro max</h3>
+          <p class="price">900$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images6.jfif" alt="" />
+          </div>
+          <h3>iphone 14 pro max</h3>
+          <p class="price">1000$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images7.webp" alt="" />
+          </div>
+          <h3>iphone 14 pro</h3>
+          <p class="price">800$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images8.jfif" alt="" />
+          </div>
+          <h3>iphone 15 pro max</h3>
+          <p class="price">1100$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images9.jfif" alt="" />
+          </div>
+          <h3>iphone 17 pro max</h3>
+          <p class="price">1300$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images10.jpg" alt="" />
+          </div>
+          <h3>Samsungc S23</h3>
+          <p class="price">670$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="images/images11.jfif" alt="" />
+          </div>
+          <h3>Samsung S23 Ultra</h3>
+          <p class="price">1200$</p>
+          <button class="add-to-cart">أضف للسلة</button>
+        </div>
+      </div>
+    </main>
+    
+
+    <div id="login-popup" class="popup-overlay">
+      <div class="popup-content">
+        <span id="login-close" class="close-popup">&times;</span>
+        <h2>تسجيل الدخول</h2>
+        <form>
+          <div class="input-group">
+            <input type="email" required placeholder="البريد الالكتروني" />
+          </div>
+          <br />
+          <div class="input-group">
+            <!-- <label>كلمة المرور</label> -->
+
+            <input type="password" required placeholder="كلمة المرور" />
+          </div>
+          <br />
+          <button type="submit" class="submit-btn">دخول</button>
+          <br />
+          <div class="auth-button">
+            <button class="btn-google">
+              <i class="fa-brands fa-google"></i>
+
+              <span>login google</span>
+            </button>
+            <br />
+            <button class="btn-apple">
+              <i class="fa-brands fa-apple"></i>
+              <span>login apple</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
